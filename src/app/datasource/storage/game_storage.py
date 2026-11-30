@@ -1,6 +1,7 @@
 import threading
+from typing import Any, Dict, Optional
 from uuid import UUID
-from typing import Dict, Any, Optional
+
 
 class GameStorage:
     def __init__(self) -> None:

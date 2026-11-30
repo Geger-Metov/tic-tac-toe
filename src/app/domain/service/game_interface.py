@@ -3,6 +3,7 @@ from uuid import UUID
 
 from app.domain.model.game import Game
 
+
 class IGameService(ABC):
     @abstractmethod
     def get_next_move(self, game: Game) -> Game:
